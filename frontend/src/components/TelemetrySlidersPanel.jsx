@@ -264,8 +264,8 @@ export const TelemetrySlidersPanel = () => {
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
               {lang === 'ar'
-                ? 'التغيير يتزامن تلقائياً مع الـ API (/api/vitals/) لإطلاق الإنذار والبروتوكول وتحديث الـ SBAR ودرجة المخاطر.'
-                : 'Changes sync automatically to POST /api/vitals/ to evaluate alerts, protocols, SBAR, and Risk Score.'}
+                ? 'تتزامن التغييرات تلقائياً لتقييم الإنذارات والبروتوكولات وتحديث تقرير SBAR ودرجة المخاطر.'
+                : 'Changes sync automatically to evaluate alerts, medical protocols, SBAR, and Risk Score.'}
             </span>
             <button
               type="button"

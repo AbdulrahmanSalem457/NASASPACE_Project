@@ -84,10 +84,6 @@ export const App = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-4 text-slate-400">
-            <a href="/swagger/" target="_blank" rel="noreferrer" className="text-cyan-400 hover:underline">
-              Swagger API Docs
-            </a>
-            <span>•</span>
             <span>
               {lang === 'ar'
                 ? 'محاكاة طبية تعليمية (ليست نصيحة طبية رسمية)'
